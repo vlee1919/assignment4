@@ -361,4 +361,20 @@ def test_operations_invalid_input_types(calc_method, a, b, expected_exception):
     with pytest.raises(expected_exception):
         calc_method(a, b)
 
+# Test for power method
+def test_power():
+    """
+    Test the multiplication method with two positive numbers.
+    
+    This test verifies that multiplying two positive numbers returns the correct product.
+    """
+    # Arrange
+    a = 3.0
+    b = 3.0
+    expected_result = 27.0
 
+    # Act
+    result = Operation.power(a, b)
+
+    # Assert
+    assert result == expected_result, f"Expected {a} * {b} to be {expected_result}, got {result}"
